@@ -2,7 +2,7 @@
 
 ##Introduction
 
-Created by Joaquin Roibal in May 2016 as Master's of Science degree independent study project for the purpose of automating ventilation surveying tasks for the mining engineering industry.
+The Ventilation Data Collection and Analysis Toolbox was developed by Joaquin Roibal from May 2016 until December 2016 as Master's of Science degree independent study project at the New Mexico Institute of Mining and Technology http://www.nmt.edu . The primary focus of this project was to develop an effective, low cost methodology to collect data for the purpose of automating ventilation surveying tasks for the mining engineering industry.
 
 ##How To Use Raspberry Pi Sense Hat Specific Weight Air Calculator Python Code
 
@@ -10,8 +10,8 @@ Python Code was developed to accept user input from Raspberry Pi Sense Hat which
  
 * Assemble Raspberry Pi and Sense Hat 
 * 3-D Print Modified Astro-Pi (Sense Hat) Case from Thingiverse
-* Download sense_hat_specific_weight.py python code
-* Open Terminal, change directory to location of sense_hat_specific_weight.py and type "sudo python3 sense_hat_specific_weight.py" . This program will print calculated values to terminal screen and display calculated specific weight of air value to Raspberry Pi Sense Hat LED screen.
+* Download repository of ventilation python code
+* Open Terminal, change directory to location of sense_hat_datacollect.py and type "sudo python3 sense_hat_datacollect.py" . This program will print calculated values to terminal screen and display calculated specific weight of air value to Raspberry Pi Sense Hat LED screen.
 
 ##Engineering Application
 
@@ -33,6 +33,3 @@ Benefits:
 ##Completed Work
 * Python Program was developed to calculate specific weight of air using Raspberry Pi and Sense Hat
 * All Code and Instructions were uploaded to GitHub 
-
-##Future Work
-* Continue work on "VentBot" which will automatically measure and calculate parameters necessary for automated performance of ventilation survey
