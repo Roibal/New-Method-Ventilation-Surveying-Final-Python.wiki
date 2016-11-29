@@ -8,8 +8,8 @@ The Ventilation Data Collection and Analysis Toolbox was developed by Joaquin Ro
 
 Python Code was developed to accept user input from Raspberry Pi Sense Hat which will automatically calculate the specific weight of air (in metric) and display the value on LED screen. 
  
-* Assemble Raspberry Pi and Sense Hat 
-* 3-D Print Modified Astro-Pi (Sense Hat) Case from Thingiverse
+* Assemble Raspberry Pi and Sense Hat [$35 + $40 = $75]
+* [Raspberry Pi HighPi Case $13.41](https://www.amazon.com/HighPi-Raspberry-Pi-Case-HiFiBerry/dp/B016954T3I) 
 * Download repository of ventilation python code
 * Open Terminal, change directory to location of sense_hat_datacollect.py and type "sudo python3 sense_hat_datacollect.py" . This program will print calculated values to terminal screen and display calculated specific weight of air value to Raspberry Pi Sense Hat LED screen.
 
