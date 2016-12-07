@@ -6,7 +6,7 @@ The Ventilation Data Collection and Analysis Toolbox was developed by Joaquin Ro
 
 ##How To Use Raspberry Pi Sense Hat Specific Weight Air Calculator Python Code
 
-Python Code was developed to accept user input from Raspberry Pi Sense Hat which will automatically calculate the specific weight of air (in metric) and display the value on LED screen. 
+Python Code was developed to accept user input from Raspberry Pi Sense Hat which will automatically calculate the specific weight of air (in metric) and display the value on LED screen. [A Great Guide to setting up Raspberry Pi](http://lifehacker.com/the-always-up-to-date-guide-to-setting-up-your-raspberr-1781419054)
  
 * Assemble Raspberry Pi and Sense Hat [$35 + $40 = $75]
 * [Raspberry Pi HighPi Case $13.41](https://www.amazon.com/HighPi-Raspberry-Pi-Case-HiFiBerry/dp/B016954T3I) 
