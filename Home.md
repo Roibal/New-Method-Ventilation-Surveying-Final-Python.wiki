@@ -1,8 +1,11 @@
-#Welcome to the Ventilation Engineering Python Program Project wiki!
+#Welcome to the 'New Method of Ventilation Engineering Data Collection and Analysis' Python Project wiki!
 
 ##Introduction
 
 The Ventilation Data Collection and Analysis Toolbox was developed by Joaquin Roibal from May 2016 until December 2016 as Master's of Science degree independent study project at the New Mexico Institute of Mining and Technology http://www.nmt.edu . The primary focus of this project was to develop an effective, low cost methodology to collect data for the purpose of automating ventilation surveying tasks for the mining engineering industry.
+
+#Methodology
+Python software was developed to perform many of the tasks required by Ventilation Engineers. Data Collection and Analysis was considered. This software is implemented using a Raspberry Pi Sense HAT. The low cost of data collection and ability to develop new insights will decrease the cost of Mine Ventilation and provides new areas for research.
 
 ##How To Use Raspberry Pi Sense Hat Specific Weight Air Calculator Python Code
 
